@@ -1,0 +1,14 @@
+C:\Users\javier\Desktop\Nueva carpeta\Ejercicio_interface\bin\Debug\net10.0\Ejercicio_interface.exe
+C:\Users\javier\Desktop\Nueva carpeta\Ejercicio_interface\bin\Debug\net10.0\Ejercicio_interface.deps.json
+C:\Users\javier\Desktop\Nueva carpeta\Ejercicio_interface\bin\Debug\net10.0\Ejercicio_interface.runtimeconfig.json
+C:\Users\javier\Desktop\Nueva carpeta\Ejercicio_interface\bin\Debug\net10.0\Ejercicio_interface.dll
+C:\Users\javier\Desktop\Nueva carpeta\Ejercicio_interface\bin\Debug\net10.0\Ejercicio_interface.pdb
+C:\Users\javier\Desktop\Nueva carpeta\Ejercicio_interface\obj\Debug\net10.0\Ejercicio_interface.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\javier\Desktop\Nueva carpeta\Ejercicio_interface\obj\Debug\net10.0\Ejercicio_interface.AssemblyInfoInputs.cache
+C:\Users\javier\Desktop\Nueva carpeta\Ejercicio_interface\obj\Debug\net10.0\Ejercicio_interface.AssemblyInfo.cs
+C:\Users\javier\Desktop\Nueva carpeta\Ejercicio_interface\obj\Debug\net10.0\Ejercicio_interface.csproj.CoreCompileInputs.cache
+C:\Users\javier\Desktop\Nueva carpeta\Ejercicio_interface\obj\Debug\net10.0\Ejercicio_interface.dll
+C:\Users\javier\Desktop\Nueva carpeta\Ejercicio_interface\obj\Debug\net10.0\refint\Ejercicio_interface.dll
+C:\Users\javier\Desktop\Nueva carpeta\Ejercicio_interface\obj\Debug\net10.0\Ejercicio_interface.pdb
+C:\Users\javier\Desktop\Nueva carpeta\Ejercicio_interface\obj\Debug\net10.0\Ejercicio_interface.genruntimeconfig.cache
+C:\Users\javier\Desktop\Nueva carpeta\Ejercicio_interface\obj\Debug\net10.0\ref\Ejercicio_interface.dll
